@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>localStorage Apps</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Apps that remember</h1>
+    <button id="theme-btn">Switch theme</button>
+  </header>
+  <main>
+    <section class="card">
+      <h2>To-do list</h2>
+      <form id="todo-form">
+        <input id="todo-text" placeholder="What needs doing?" required>
+        <button>Add</button>
+      </form>
+      <div id="filters">
+        <button data-filter="all">All</button>
+        <button data-filter="active">Active</button>
+        <button data-filter="done">Done</button>
+      </div>
+      <ul id="todo-list"></ul>
+      <p><span id="todo-count"></span> <button id="todo-clear">Clear completed</button></p>
+    </section>
+
+    <section class="card">
+      <div id="start" class="screen">
+        <h2>Web Quiz</h2>
+        <select id="difficulty">
+          <option value="20">Easy</option><option value="15" selected>Medium</option>
+          <option value="8">Hard</option>
+        </select>
+        <button id="start-btn">Start</button>
+        <button id="reset-board">Reset leaderboard</button>
+      </div>
+      <div id="quiz" class="screen hidden">
+        <p><span id="number"></span> | Time left: <b id="time"></b> s</p>
+        <div class="track"><div id="bar"></div></div>
+        <h3 id="question"></h3>
+        <div id="options"></div>
+        <p>Score: <b id="score"></b> <span id="streak"></span></p>
+      </div>
+      <div id="result" class="screen hidden">
+        <h2>Final score: <span id="final"></span></h2>
+        <form id="save-form">
+          <input id="name" placeholder="Your name" maxlength="30" required>
+          <div id="picker">
+            <button type="button" id="emoji-btn">&#128512; Add emoji</button>
+            <div id="panel" class="hidden">
+              <div id="tabs"></div>
+              <input id="search" type="search" placeholder="Search emoji">
+              <div id="emojis"></div>
+            </div>
+          </div>
+          <button id="save-btn">Save score</button>
+        </form>
+        <h3>Top 5</h3>
+        <ol id="board"></ol>
+        <button id="again">Play again</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Weather (cached 10 minutes)</h2>
+      <form id="weather-form">
+        <input id="city" placeholder="e.g. Jaipur" required>
+        <button>Search</button>
+      </form>
+      <p id="weather-result"></p>
+      <p>Network requests saved: <b id="saved"></b></p>
+    </section>
+
+    <section class="card">
+      <h2>Expense tracker</h2>
+      <form id="expense-form">
+        <input id="item" placeholder="Item" required>
+        <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount (Rs)" required>
+        <input id="date" type="date" required>
+        <button>Add</button>
+      </form>
+      <ul id="expense-list"></ul>
+      <p>Total: <b id="total"></b></p>
+      <button id="export">Export .json</button>
+      <label>Import .json <input id="import" type="file" accept=".json"></label>
+    </section>
+  </main>
+  <script src="app.js"></script>
+  <script src="../p6-quiz/app.js"></script>
+</body>
+</html>
