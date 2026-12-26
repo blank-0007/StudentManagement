@@ -21,7 +21,7 @@ This repository contains Web Development Lab experiments and practical projects 
 
 ## 🚀 Lab Practical Overview
 
-**Viva preparation:** [All 28 workbook viva questions and answers](VIVA.md). AI-assisted revision notes are also saved in NOTES.md for Experiments 8–12. Review and explain the answers in your own words.
+**Viva preparation:** [All 28 workbook viva questions and answers](VIVA.md). AI-assisted revision notes are also saved in NOTES.md for Experiments 5–12. Review and explain the answers in your own words.
 
 
 | Experiment | Title (lab index) | Directory / File |
@@ -30,16 +30,16 @@ This repository contains Web Development Lab experiments and practical projects 
 | **2** | Design/develop a personal résumé/portfolio | [portfolio.html](portfolio.html) |
 | **3** | Design and develop an HTML registration form | [registration.html](registration.html) |
 | **4** | Design and style a responsive one-page personal profile | [p4-box-model/](p4-box-model/) |
-| **5** | Responsive layout with Flexbox | Source code not yet uploaded |
-| **6** | Build an auto-responsive photo gallery and an admin dashboard | Source code not yet uploaded |
-| **7** | Enhance the Practical 2 landing page using CSS | Source code not yet uploaded |
+| **5** | Responsive layout with Flexbox | [p5-flexbox/](p5-flexbox/) |
+| **6** | Build an auto-responsive photo gallery and an admin dashboard | [p6-grid/](p6-grid/) |
+| **7** | Enhance the Practical 2 landing page using CSS | [p7-animation/](p7-animation/) |
 | **8** | To-do list and sticky notes | [p8-todo/](p8-todo/) |
 | **9** | Quiz, emoji picker and dashboard/leaderboard | [p9-quiz/](p9-quiz/) |
 | **10** | Fetch data from a public REST API | [p10-api/](p10-api/) |
 | **11** | Save data with localStorage | [p11-storage/](p11-storage/) |
 | **12** | Capstone with serverless LLM widget | [p12-capstone/](p12-capstone/) |
 
-Numbering follows the twelve-entry handwritten lab index. The supplied workbook contains viva questions for Experiments 4–12. Code for Experiments 5–7 has not been supplied or uploaded; their viva notes are available in [VIVA.md](VIVA.md).
+Numbering follows the twelve-entry handwritten lab index. The supplied workbook contains viva questions for Experiments 4–12. All Experiments 2–12 now have source files; Experiment 1 covers Git/GitHub setup rather than a standalone program. The code for Experiments 5–7 was transcribed from the supplied notebook with documented AI-assisted repairs. Viva notes are available in [VIVA.md](VIVA.md).
 
 ---
 

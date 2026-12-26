@@ -1,0 +1,45 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: system-ui, sans-serif; background: #f1f5f9; color: #0f172a; }
+.top-nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.5rem; background: #fff; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); grid-auto-rows: 180px; grid-auto-flow: dense; gap: 12px; padding: 16px; }
+.gallery figure { position: relative; overflow: hidden; border-radius: 6px; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery figcaption { position: absolute; bottom: 0; inset-inline: 0; padding: 6px 10px; background: rgba(0,0,0,.65); color: #fff; font-size: .85rem; }
+.banner { grid-column: 1 / -1; }
+.span-col { grid-column: span 2; }
+.span-row { grid-row: span 2; }
+.span-both { grid-column: span 2; grid-row: span 2; }
+/* Base dashboard layout restored from the exercise objective. */
+.dashboard {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 220px repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto 1fr auto auto;
+  grid-template-areas: "top top top top" "side k1 k2 k3" "side chart chart chart" "side table table notes" "foot foot foot foot";
+  padding: 12px;
+  gap: 12px;
+}
+.dashboard > * { background: #fff; padding: 1rem; border-radius: 8px; border: 1px solid #cbd5e1; min-width: 0; }
+.top { grid-area: top; display: flex; justify-content: space-between; align-items: center; }
+.side { grid-area: side; background: #1e293b; color: #f8fafc; }
+.k1 { grid-area: k1; }
+.k2 { grid-area: k2; }
+.k3 { grid-area: k3; }
+.kpi p { font-size: 1.5rem; font-weight: 700; color: #2563eb; margin-top: .3rem; }
+.chart { grid-area: chart; }
+.table-box { grid-area: table; overflow-x: auto; }
+.notes { grid-area: notes; }
+.foot { grid-area: foot; display: flex; justify-content: center; align-items: center; padding: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: .5rem; font-size: .9rem; }
+th, td { text-align: left; padding: 4px; border-bottom: 1px solid #e2e8f0; }
+@media (max-width: 800px) {
+  .dashboard { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "top" "k1" "k2" "k3" "chart" "table" "notes" "side" "foot"; }
+}
+/* The implicit column can shrink without a gallery media query. */
+.gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); grid-auto-columns: minmax(0, 1fr); }
+.top-nav { gap: 1rem; flex-wrap: wrap; }
+/* Keep the gallery readable when only one track fits, without a viewport media query. */
+body:not(.dashboard) { container-type: inline-size; }
+@container (max-width: 483px) {
+  .span-col, .span-both { grid-column: span 1; }
+}

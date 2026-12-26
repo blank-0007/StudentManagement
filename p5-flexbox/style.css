@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; }
+body { min-height: 100vh; display: flex; flex-direction: column; font-family: system-ui, sans-serif; color: #1e293b; }
+main { flex: 1; }
+.navbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 1rem; padding: .8rem 2rem; background: #fff; border-bottom: 1px solid #e2e8f0; }
+.logo { font-weight: 700; font-size: 1.2rem; text-decoration: none; color: #0f172a; }
+.nav-links { list-style: none; display: flex; gap: 1.2rem; padding: 0; margin-left: auto; }
+.nav-links a { text-decoration: none; color: #334155; }
+.btn-pill { background: #2563eb; color: #fff; padding: .45rem 1.1rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+.hero { min-height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 1rem; padding: 2rem; background: #eff6ff; }
+.section { max-width: 1100px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+.section h2 { margin-bottom: 1.2rem; }
+.card-grid { display: flex; flex-wrap: wrap; gap: 1rem; }
+.card { flex: 1 1 260px; display: flex; flex-direction: column; gap: .5rem; padding: 1.2rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+.card a { margin-top: auto; color: #2563eb; font-weight: 600; text-decoration: none; }
+.testimonials { display: flex; flex-wrap: wrap; gap: 1rem; }
+.t-item { flex: 1 1 260px; gap: .8rem; padding: 1rem; border: 1px solid #e2e8f0; border-radius: 8px; }
+.avatar { width: 40px; height: 40px; color: #fff; display: flex; align-items: center; }
+footer { padding: 1rem; text-align: center; background: #0f172a; color: #f8fafc; }
+@media (max-width: 600px) {
+  .navbar { flex-wrap: wrap; }
+  .btn-pill { margin-left: auto; }
+  .nav-links { order: 3; width: 100%; justify-content: center; margin-left: 0; padding-top: .5rem; border-top: 1px solid #f1f5f9; }
+}
+/* Completion of missing testimonial and pricing layout rules. */
+.t-item { display: flex; align-items: center; }
+.avatar { flex-shrink: 0; justify-content: center; background: #2563eb; border-radius: 50%; }
+.pricing-grid { display: flex; flex-wrap: wrap; gap: 1rem; }
+.price-card { flex: 1 1 260px; display: flex; flex-direction: column; gap: .5rem; padding: 1.2rem; border: 1px solid #cbd5e1; border-radius: 8px; }
+.hero .btn-pill { margin-left: 0; }
+.price-card.featured { border-color: #2563eb; }

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseFlow - Animated Landing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <a href="#" class="logo">PulseFlow</a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#signup" class="btn-pill">Sign up</a>
+</nav>
+<main>
+  <section class="hero">
+    <h1>Ship faster with PulseFlow</h1>
+    <p>Automated workflows built for modern engineering teams.</p>
+    <a id="signup" href="#features" class="btn-pill cta-pulse">Features</a>
+  </section>
+  <section id="features" class="section reveal">
+    <h2>Features</h2>
+    <div class="card-grid">
+      <article class="card">
+        <span>⚡</span><h3>Fast Sync</h3>
+        <p>Real-time updates across devices.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <span>🔒</span><h3>Zero Trust</h3>
+        <p>End-to-end encryption &amp; audit logs.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <span>📊</span><h3>Live Metrics</h3>
+        <p>Instant latency dashboards.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <span>🔔</span><h3>Auto Alerts</h3>
+        <p>Smart anomaly detection.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <span>🔗</span><h3>REST Hooks</h3>
+        <p>Connect any external service.</p>
+        <a href="#">Learn more</a>
+      </article>
+      <article class="card">
+        <span>🌐</span><h3>Edge Nodes</h3>
+        <p>Global routing in 40 regions.</p>
+        <a href="#">Learn more</a>
+      </article>
+    </div>
+  </section>
+  <section id="pricing" class="section reveal">
+    <h2>Loading Preview</h2>
+    <div class="spinner" aria-label="Loading"></div>
+  </section>
+</main>
+<footer id="contact">&copy; 2026 PulseFlow Inc.</footer>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, {threshold: 0.15});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
