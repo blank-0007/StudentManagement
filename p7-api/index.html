@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokemon and Weather</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Public REST API Explorer</h1>
+  <main>
+    <section class="panel">
+      <h2>Pok&eacute;mon</h2>
+      <form id="poke-form">
+        <input id="poke-input" placeholder="e.g. pikachu" required>
+        <button>Search</button>
+      </form>
+      <div id="poke-result"></div>
+      <h3>Browse</h3>
+      <div id="browse"></div>
+      <div class="pager">
+        <button id="prev">Previous</button>
+        <span id="page"></span>
+        <button id="next">Next</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Weather</h2>
+      <form id="weather-form" novalidate>
+        <input id="city" placeholder="e.g. Jaipur">
+        <button>Search</button>
+      </form>
+      <div id="weather-result"></div>
+
+      <h2>Compare two cities</h2>
+      <form id="compare-form" novalidate>
+        <input id="city-a" placeholder="First city">
+        <input id="city-b" placeholder="Second city">
+        <button>Compare</button>
+      </form>
+      <div class="compare">
+        <div id="result-a"></div>
+        <div id="result-b"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
