@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px;
+  font: 16px/1.5 system-ui, sans-serif; background: #eef2f7; color: #1f2937;
+}
+.card {
+  width: 100%; max-width: 520px; padding: 24px; background: #fff;
+  border-radius: 16px; box-shadow: 0 6px 20px rgb(0 0 0 / .1);
+}
+.hidden { display: none !important; }
+#start { display: grid; gap: 16px; text-align: center; }
+label { display: grid; gap: 6px; }
+button, input, select {
+  font: inherit; padding: 10px 14px; border-radius: 10px;
+  border: 1px solid #cbd5e1; background: #fff;
+}
+button { cursor: pointer; }
+#start-btn, #save-btn, #again {
+  background: #2563eb; border-color: #2563eb; color: #fff;
+}
+button:disabled { opacity: .5; cursor: default; }
+.row { display: flex; justify-content: space-between; }
+.track {
+  height: 8px; margin-top: 10px; background: #e5e7eb;
+  border-radius: 99px; overflow: hidden;
+}
+#bar { height: 100%; background: #2563eb; transition: width 1s linear; }
+#options { display: grid; gap: 10px; }
+#options button { text-align: left; border-width: 2px; }
+#options button:hover { border-color: #2563eb; }
+#options button.correct { background: #dcfce7; border-color: #16a34a; }
+#options button.wrong { background: #fee2e2; border-color: #dc2626; }
+#streak { color: #d97706; margin-left: 8px; }
+#save-form { display: grid; gap: 10px; }
+#picker { position: relative; }
+#picker > button { width: 100%; }
+#panel {
+  position: absolute; z-index: 5; width: 100%; margin-top: 6px; padding: 12px;
+  background: #fff; border: 1px solid #cbd5e1; border-radius: 12px;
+  box-shadow: 0 10px 24px rgb(0 0 0 / .14);
+}
+#tabs { display: flex; gap: 6px; margin-bottom: 8px; }
+#tabs button { flex: 1; padding: 6px; }
+#tabs button.active { background: #dbeafe; border-color: #2563eb; }
+#search { width: 100%; margin-bottom: 8px; }
+#emojis { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px;
+     }
+#emojis button { padding: 6px 0; font-size: 1.3rem; border-radius: 50%; }
+#board { padding: 0; list-style: none; }
+#board li {
+  display: flex; gap: 10px; padding: 8px; border-radius: 8px;
+}
+#board li b { margin-left: auto; }
+#board li.me { background: #dbeafe; }
+#again { width: 100%; }
+@media (max-width: 400px) { .card { padding: 16px; } }

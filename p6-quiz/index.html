@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Quiz</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <section id="start" class="screen">
+      <h1>Web Development Quiz</h1>
+      <p>8 questions. Answer with the mouse or keys 1 to 4.</p>
+      <label>Difficulty
+        <select id="difficulty">
+          <option value="20">Easy (20 s)</option>
+          <option value="15" selected>Medium (15 s)</option>
+          <option value="8">Hard (8 s)</option>
+        </select>
+      </label>
+      <button id="start-btn">Start</button>
+    </section>
+
+    <section id="quiz" class="screen hidden">
+      <div class="row">
+        <span id="number"></span>
+        <span>Time left: <b id="time"></b> s</span>
+      </div>
+      <div class="track"><div id="bar"></div></div>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p>Score: <b id="score"></b> <span id="streak"></span></p>
+    </section>
+
+    <section id="result" class="screen hidden">
+      <h2>Final score: <span id="final"></span></h2>
+      <form id="save-form">
+        <input id="name" placeholder="Your name" maxlength="30" required>
+        <div id="picker">
+          <button type="button" id="emoji-btn">&#128512; Add emoji</button>
+          <div id="panel" class="hidden">
+            <div id="tabs"></div>
+            <input id="search" type="search" placeholder="Search emoji">
+            <div id="emojis"></div>
+          </div>
+        </div>
+        <button id="save-btn">Save score</button>
+      </form>
+      <h3>Leaderboard, top 5</h3>
+      <ol id="board"></ol>
+      <button id="again">Play again</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
