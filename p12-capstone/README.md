@@ -1,4 +1,4 @@
-# Experiment 9: TaskMate
+# Experiment 12: TaskMate
 
 Open `index.html` from a local HTTP server to use the task list.
 The chat widget requires a host supporting the `api/chat.js` serverless function.

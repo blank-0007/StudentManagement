@@ -20,7 +20,7 @@ const emojiData = {
   Food: { "\u{1F355}": "pizza", "\u{1F354}": "burger", "\u{1F34E}": "apple", "\u{1F34C}": "banana",
           "\u{1F369}": "donut", "\u{1F370}": "cake", "\u{1F35F}": "fries", "\u{1F353}": "strawberry" },
 };
-// Experiment 8 supplies window.Store to make these persistent
+// Experiment 11 supplies window.Store to make these persistent
 const Store = window.Store || { loadBoard: () => [], saveBoard() {}, loadName: () => "", saveName() {} };
 
 /* ---------- State and logic ---------- */

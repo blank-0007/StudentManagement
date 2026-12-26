@@ -1,4 +1,4 @@
-# Experiment 9: Deploy your app and add a serverless LLM widget (capstone) — Viva
+# Experiment 12: Deploy your app and add a serverless LLM widget (capstone) — Viva
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 

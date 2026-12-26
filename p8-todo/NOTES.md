@@ -1,4 +1,4 @@
-# Experiment 5: JavaScript DOM project (to-do list and sticky notes) — Viva
+# Experiment 8: JavaScript DOM project (to-do list and sticky notes) — Viva
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 

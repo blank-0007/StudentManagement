@@ -1,4 +1,4 @@
-# Experiment 7: Fetch data from a public REST API — Viva
+# Experiment 10: Fetch data from a public REST API — Viva
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 

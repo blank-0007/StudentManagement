@@ -21,7 +21,7 @@ function save(key, value) {
     console.warn("Could not save:", error);
   }
 }
-// Read by the Experiment 6 quiz script, which loads after this file
+// Read by the Experiment 9 quiz script, which loads after this file
 window.Store = {
   loadBoard: () => load(KEYS.board),
   saveBoard: (rows) => save(KEYS.board, rows),

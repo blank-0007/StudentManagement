@@ -1,4 +1,4 @@
-# Experiment 6: Event-driven project (quiz, emoji picker and leaderboard) — Viva
+# Experiment 9: Event-driven project (quiz, emoji picker and leaderboard) — Viva
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 

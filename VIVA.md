@@ -2,7 +2,7 @@
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 
-All 28 workbook questions, grouped by experiment.
+All 28 workbook questions, grouped by repository experiment. The five recovered workbook exercises are numbered 8–12 here.
 
 ## Experiment 1: Box model, typography and backgrounds
 
@@ -60,7 +60,7 @@ They start with styles suited to small screens, then add larger-screen layouts u
 
 Some users experience dizziness or discomfort from motion. The media query lets the site reduce or disable unnecessary animation for those users.
 
-## Experiment 5: JavaScript DOM project (to-do list and sticky notes)
+## Experiment 8: JavaScript DOM project (to-do list and sticky notes)
 
 ### Q1. What is event delegation and why do you need it here?
 
@@ -74,7 +74,7 @@ The array is the source of truth. It makes adding, editing, filtering and deleti
 
 innerHTML treats user input as HTML, which can allow malicious markup or scripts to execute (XSS). textContent displays the input as plain text.
 
-## Experiment 6: Event-driven project (quiz, emoji picker and leaderboard)
+## Experiment 9: Event-driven project (quiz, emoji picker and leaderboard)
 
 ### Q1. What can go wrong if two timers are running at once?
 
@@ -88,7 +88,7 @@ The quiz tracks its current state. The show function displays the relevant scree
 
 Event delegation handles clicks on all current and newly generated option buttons using a single listener. This avoids registering new listeners for each question.
 
-## Experiment 7: Fetch data from a public REST API
+## Experiment 10: Fetch data from a public REST API
 
 ### Q1. What does await do, and why must the function be marked async?
 
@@ -102,7 +102,7 @@ fetch does not reject automatically for HTTP errors such as 404 or 500. response
 
 The Network tab displays requests made by the page, including URLs, methods, status codes, timing and response data. It helps debug API calls.
 
-## Experiment 8: Save app data with localStorage
+## Experiment 11: Save app data with localStorage
 
 ### Q1. Why do you need JSON.stringify before saving an array?
 
@@ -116,7 +116,7 @@ Stored data may be missing or invalid JSON. try/catch prevents parsing errors fr
 
 Scripts running on the same origin can read localStorage, so an XSS attack can steal a stored token. For session authentication, a well-configured Secure, HttpOnly, SameSite cookie is generally safer.
 
-## Experiment 9: Deploy your app and add a serverless LLM widget (capstone)
+## Experiment 12: Deploy your app and add a serverless LLM widget (capstone)
 
 ### Q1. What is a serverless function, and why use one instead of calling the AI service directly from the browser?
 
