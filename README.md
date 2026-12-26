@@ -26,6 +26,11 @@ This repository contains Web Development Lab experiments and practical projects 
 | **Practical 1** | [`p1-box-model/`](p1-box-model/) | CSS Box Model, Fluid Typography, Card Layouts, Backgrounds & Margin Collapsing |
 | **Experiment 2** | [`portfolio.html`](portfolio.html) | Semantic HTML5 Personal Resume & Technical Portfolio Webpage |
 | **Experiment 3** | [`registration.html`](registration.html) | Accessible Student Registration Form with Semantic Fieldsets and Native HTML5 Validation |
+| **Experiment 5** | [`p5-todo/`](p5-todo/) | To-do list with editing, priority, due dates and draggable sticky notes |
+| **Experiment 6** | [`p6-quiz/`](p6-quiz/) | Timed web quiz, scoring, emoji picker and leaderboard |
+| **Experiment 7** | [`p7-api/`](p7-api/) | Public REST APIs: Pokémon browser and weather comparison |
+| **Experiment 8** | [`p8-storage/`](p8-storage/) | Persistent tasks, quiz scores, theme, cached weather and expenses |
+| **Experiment 9** | [`p9-capstone/`](p9-capstone/) | TaskMate to-do app with a serverless LLM helper |
 
 ---
 
@@ -146,3 +151,11 @@ It eliminates the need for bulky breakpoint-based media queries for font scaling
      python3 -m http.server 8000
      ```
    - Navigate to `http://localhost:8000` to view the student portal, or `http://localhost:8000/p1-box-model/` for Practical 1.
+
+## Experiments 5–9: running the apps
+
+These experiment folders contain the HTML, CSS and JavaScript code recovered from the supplied lab handout with PDF line wraps repaired. They were checked with JavaScript syntax checks and browser smoke tests.
+
+Start the Python server shown above and open the corresponding directory from the table. Experiment 8 reuses the quiz script from Experiment 6; keep the folder layout intact. Experiment 7 and the weather component of Experiment 8 require internet access to public APIs.
+
+Experiment 9 requires a serverless JavaScript host for `/api/chat`. See [its setup instructions](p9-capstone/README.md). The LLM provider response was tested with a mock; a live call requires your own server-side API credentials.

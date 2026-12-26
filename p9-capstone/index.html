@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+  <meta name="description" content="A to-do list with a built-in AI task helper.">
+  <title>TaskMate - To-do list with AI helper</title>
+  <link rel="icon"
+   href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle
+     cx='5' cy='5' r='5' fill='%232563eb'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>TaskMate</h1>
+    <p>Plan your day, and ask the AI helper when you get stuck.</p>
+    <form id="task-form">
+      <input id="task-text" placeholder="What needs doing?" required>
+      <button>Add</button>
+    </form>
+    <ul id="tasks"></ul>
+    <p id="count"></p>
+  </main>
+
+  <button id="chat-toggle" aria-label="Open or close chat" aria-expanded="false">
+    &#128172;
+  </button>
+  <section id="chat" hidden>
+    <header>
+      <b>Task helper</b>
+      <button id="clear-chat">Clear chat</button>
+    </header>
+    <div id="messages" aria-live="polite"></div>
+    <p id="typing" hidden>typing...</p>
+    <div id="quick">
+      <button>How do I plan my day?</button>
+      <button>Which task should I do first?</button>
+      <button>Summarise my tasks</button>
+    </div>
+    <form id="chat-form">
+      <input id="chat-input" placeholder="Ask something" maxlength="500" required>
+      <button id="send">Send</button>
+    </form>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>
