@@ -21,6 +21,9 @@ This repository contains Web Development Lab experiments and practical projects 
 
 ## 🚀 Lab Practical Overview
 
+**Viva preparation:** [All 28 workbook viva questions and answers](VIVA.md). AI-assisted revision notes are also saved in NOTES.md for Experiments 5–9. Review and explain the answers in your own words.
+
+
 | Experiment / Practical | Directory / File | Description |
 | :--- | :--- | :--- |
 | **Practical 1** | [`p1-box-model/`](p1-box-model/) | CSS Box Model, Fluid Typography, Card Layouts, Backgrounds & Margin Collapsing |
