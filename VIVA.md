@@ -2,9 +2,9 @@
 
 > AI-assisted study notes based on the supplied Web Development Lab Workbook. Review these explanations and express them in your own words for the viva.
 
-All 28 workbook questions, grouped by repository experiment. The five recovered workbook exercises are numbered 8–12 here.
+All 28 workbook questions, grouped by repository experiment. The workbook’s nine practicals correspond to Experiments 4–12 in the handwritten lab index. The workbook does not supply separate viva questions for Experiments 1–3.
 
-## Experiment 1: Box model, typography and backgrounds
+## Experiment 4: Box model, typography and backgrounds
 
 ### Q1. What is the difference between margin and padding?
 
@@ -18,7 +18,7 @@ It scales a background image proportionally until it covers the entire area. Ext
 
 With border-box, the specified width and height include padding and borders. With content-box, padding and borders add to the specified size, making layouts harder to calculate.
 
-## Experiment 2: Responsive layout with Flexbox
+## Experiment 5: Responsive layout with Flexbox
 
 ### Q1. What is the difference between justify-content and align-items?
 
@@ -32,7 +32,7 @@ The values are flex-grow (1), flex-shrink (1), and flex-basis (260px). The item 
 
 Use Flexbox for a one-dimensional layout such as a navbar or a row of buttons. Use Grid when rows and columns must be controlled together.
 
-## Experiment 3: Page layout with CSS Grid
+## Experiment 6: Page layout with CSS Grid
 
 ### Q1. When would you use Grid rather than Flexbox?
 
@@ -46,7 +46,7 @@ Use Grid for two-dimensional layouts requiring control over rows and columns, su
 
 auto-fit adjusts the number of columns that fit the container (typically using minmax) and collapses empty tracks. A fixed number always creates that specified number of columns.
 
-## Experiment 4: Transitions, animations and media queries
+## Experiment 7: Transitions, animations and media queries
 
 ### Q1. What is the difference between a transition and an animation?
 

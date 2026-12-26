@@ -1,10 +1,10 @@
-# Practical 1: Box Model, Typography and Backgrounds — Notes & Viva
+# Experiment 4: Box Model, Typography and Backgrounds — Notes & Viva
 
 ## Student Information
 - **Name:** Kaushal Dhaked
 - **Degree:** B.Tech CSE (AI & ML)
 - **Institution:** MSOT (Mirai Campus), Jaipur, Rajasthan
-- **Lab Directory:** `p1-box-model/`
+- **Lab Directory:** `p4-box-model/`
 
 ---
 

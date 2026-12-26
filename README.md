@@ -7,7 +7,7 @@ This repository contains Web Development Lab experiments and practical projects 
 ## 📑 Table of Contents
 
 1. [Lab Practical Overview](#-lab-practical-overview)
-2. [Practical 1: Box Model, Typography and Backgrounds](#-practical-1-box-model-typography-and-backgrounds)
+2. [Experiment 4: Box Model, Typography and Backgrounds](#-experiment-4-box-model-typography-and-backgrounds)
    - [File Structure](#file-structure)
    - [HTML Implementation](#html-implementation)
    - [CSS Implementation](#css-implementation)
@@ -24,35 +24,41 @@ This repository contains Web Development Lab experiments and practical projects 
 **Viva preparation:** [All 28 workbook viva questions and answers](VIVA.md). AI-assisted revision notes are also saved in NOTES.md for Experiments 8–12. Review and explain the answers in your own words.
 
 
-| Experiment / Practical | Directory / File | Description |
+| Experiment | Title (lab index) | Directory / File |
 | :--- | :--- | :--- |
-| **Practical 1** | [`p1-box-model/`](p1-box-model/) | CSS Box Model, Fluid Typography, Card Layouts, Backgrounds & Margin Collapsing |
-| **Experiment 2** | [`portfolio.html`](portfolio.html) | Semantic HTML5 Personal Resume & Technical Portfolio Webpage |
-| **Experiment 3** | [`registration.html`](registration.html) | Accessible Student Registration Form with Semantic Fieldsets and Native HTML5 Validation |
-| **Experiment 8** | [`p8-todo/`](p8-todo/) | To-do list with editing, priority, due dates and draggable sticky notes |
-| **Experiment 9** | [`p9-quiz/`](p9-quiz/) | Timed web quiz, scoring, emoji picker and leaderboard |
-| **Experiment 10** | [`p10-api/`](p10-api/) | Public REST APIs: Pokémon browser and weather comparison |
-| **Experiment 11** | [`p11-storage/`](p11-storage/) | Persistent tasks, quiz scores, theme, cached weather and expenses |
-| **Experiment 12** | [`p12-capstone/`](p12-capstone/) | TaskMate to-do app with a serverless LLM helper |
+| **1** | Explain steps to set up Git and GitHub | No separate source file supplied |
+| **2** | Design/develop a personal résumé/portfolio | [portfolio.html](portfolio.html) |
+| **3** | Design and develop an HTML registration form | [registration.html](registration.html) |
+| **4** | Design and style a responsive one-page personal profile | [p4-box-model/](p4-box-model/) |
+| **5** | Responsive layout with Flexbox | Source code not yet uploaded |
+| **6** | Build an auto-responsive photo gallery and an admin dashboard | Source code not yet uploaded |
+| **7** | Enhance the Practical 2 landing page using CSS | Source code not yet uploaded |
+| **8** | To-do list and sticky notes | [p8-todo/](p8-todo/) |
+| **9** | Quiz, emoji picker and dashboard/leaderboard | [p9-quiz/](p9-quiz/) |
+| **10** | Fetch data from a public REST API | [p10-api/](p10-api/) |
+| **11** | Save data with localStorage | [p11-storage/](p11-storage/) |
+| **12** | Capstone with serverless LLM widget | [p12-capstone/](p12-capstone/) |
+
+Numbering follows the twelve-entry handwritten lab index. The supplied workbook contains viva questions for Experiments 4–12. Code for Experiments 5–7 has not been supplied or uploaded; their viva notes are available in [VIVA.md](VIVA.md).
 
 ---
 
-## 🎨 Practical 1: Box Model, Typography and Backgrounds
+## 🎨 Experiment 4: Box Model, Typography and Backgrounds
 
 ### File Structure
 ```
-p1-box-model/
+p4-box-model/
 ├── index.html       # Semantic HTML5 profile card layout
 ├── style.css        # CSS3 box-model, typography, and background styling
 └── NOTES.md         # Lab observation measurement & viva answers
 ```
 
-### HTML Implementation (`p1-box-model/index.html`)
+### HTML Implementation (`p4-box-model/index.html`)
 - **Semantic structure:** `<header>`, `<main>`, `<section class="card">`, `<blockquote>`, and `<ul>`.
 - **Typography font pairing:** Google Fonts `Inter` (sans-serif body) & `Space Grotesk` (headings).
 - **Responsive container:** Clean flexbox header with avatar profile and structured cards.
 
-### CSS Implementation (`p1-box-model/style.css`)
+### CSS Implementation (`p4-box-model/style.css`)
 - **Universal Box-Sizing:** `* { box-sizing: border-box; }` ensuring layout stability.
 - **Layered Backgrounds:** Header overlay combining dual semi-transparent linear gradients with an Unsplash background image (`background-size: cover; background-position: center;`).
 - **Avatar Ring:** Circular border with CSS `outline` and `outline-offset: 2px` for a modern elevated ring effect.
@@ -148,12 +154,12 @@ It eliminates the need for bulky breakpoint-based media queries for font scaling
    ```
 
 2. **Open in any modern browser:**
-   - Double-click `index.html` or `p1-box-model/index.html`.
+   - Double-click `index.html` or `p4-box-model/index.html`.
    - Or start a local server using Python:
      ```bash
      python3 -m http.server 8000
      ```
-   - Navigate to `http://localhost:8000` to view the student portal, or `http://localhost:8000/p1-box-model/` for Practical 1.
+   - Navigate to `http://localhost:8000` to view the student portal, or `http://localhost:8000/p4-box-model/` for Experiment 4.
 
 ## Experiments 8–12: running the apps
 
